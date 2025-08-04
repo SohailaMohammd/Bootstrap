@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bondi</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;500&display=swap">
+
+
+</head>
+
+<body>
+
+    <!-- nav bar  -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container-fluid">
+            <img src="./images/beach-1850059_1280.jpg" class="rounded-circle me-2" width="70px" height="70px"
+                alt="Cinque Terre">
+            <a class="navbar-brand" href="#">SunShine</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportContent" aria-controls="navbarSupportContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" aria-current="page">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active me-1" aria-current="page">Link</a>
+                    </li>
+                    <div class="dropdown">
+                        <button type="button" class="btn drop dropdown-toggle" data-bs-toggle="dropdown">
+                            Trips
+                        </button>
+                        <ul class="dropdown-menu" style="background-color: rgba(255, 255, 255, 0.692);">
+                            <li><a class="dropdown-item" style="color: #008dd3;" href="#">CAIRO</a></li>
+                            <li><a class="dropdown-item" style="color: #008dd3;" href="#">ALEX</a></li>
+                            <hr class="dropdown-divider bg-info">
+                            <li><a class="dropdown-item" style="color: #008dd3;" href="#">LUXOR</a></li>
+                            <li><a class="dropdown-item" style="color: #008dd3;" href="#">ASWAN</a></li>
+                            <li><a class="dropdown-item" style="color: #008dd3;" href="#">SHARM EL SHIKH</a></li>
+                            <li><a class="dropdown-item" style="color: #008dd3;" href="#">EL GLALA</a></li>
+                            <li><a class="dropdown-item" style="color: #008dd3;" href="#">MORE...</a></li>
+
+                        </ul>
+                    </div>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" aria-current="page">About</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2 " type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn me-2 searc" type="button">
+                        Search
+                    </button>
+                    <button class="btn searc" type="button" data-bs-toggle="modal" data-bs-target="#loginModal3">
+                        login
+                    </button>
+
+                </form>
+                <div class="modal fade" id="loginModal3" tabindex="-1" aria-labelledby="loginModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header bg-info text-white">
+                                <h5 class="modal-title" id="loginModalLabel">Login</h5>
+                                <button type="button" class="btn-close bg-light" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form>
+
+                                    <div class="mb-3">
+                                        <label for="emailInput" class="form-label">Email address</label>
+                                        <input type="email" class="form-control" id="emailInput">
+                                        <div class="form-text">We'll never share your email with anyone else.</div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="passwordInput" class="form-label">Password</label>
+                                        <input type="password" class="form-control" id="passwordInput">
+                                    </div>
+
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" id="rememberSwitch">
+                                        <label class="form-check-label text-info" for="rememberSwitch">Remmember
+                                            me</label>
+                                    </div>
+                                </form>
+                            </div>
+
+
+                            <div class="modal-footer d-flex justify-content-between">
+                                <button type="button" class="btn btn-info">Login</button>
+                                <button type="button" class="btn btn-info" data-bs-dismiss="modal">Close</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- end nav bar  -->
+
+    <!-- start home  -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./images/sea-island-3879937_1280.jpg" class="d-block w-100" height="680px" alt="...">
+                <div class="carousel-caption"
+                    style="background-color: rgba(1, 88, 110, 0.583); padding: 15px; border-radius: 10px;">
+                    <h5 class="fs-2">Sharm El Sheikh</h5>
+                    <p class="para">Enjoy the beauty of Sharm El Sheikh with its clear waters and vibrant marine life.</p>
+                    <button type="button" class="btn text-white my-3 btn-info m-2">Visit</button>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./images/hallstatt-3609863_1280.jpg" class="d-block w-100" width="200px" height="680px"
+                    alt="...">
+                <div class="carousel-caption"
+                    style="background-color: rgba(1, 88, 110, 0.583); padding: 15px; border-radius: 10px;">
+                    <h5 class="fs-2">Dahab</h5>
+                    <p>Discover Dahab’s charm with golden beaches and crystal-clear waters perfect for diving.</p>
+                    <button type="button" class="btn my-3 text-white btn-info">Visit</button>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./images/polynesia-3021072_1280.jpg" class="d-block w-100" width="200px" height="680px"
+                    alt="...">
+                <div class="carousel-caption "
+                    style="background-color: rgba(1, 88, 110, 0.583); padding: 15px; border-radius: 10px;">
+                    <h5 class="fs-2">Maldives</h5>
+                    <p>Experience the Maldives with its turquoise waters and stunning white sand beaches.</p>
+                    <button type="button" class="btn text-white my-3 btn-info">Visit</button>
+                </div>
+            </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+
+    </div>
+    <div class="position-fixed top-50 end-0 me-5 translate-middle-y d-flex flex-column gap-3 p-2 z-3">
+        <a href="#" class="btn facebook rounded-circle"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="btn whatsapp rounded-circle"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="btn twitter rounded-circle"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="btn linked rounded-circle"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="btn inst rounded-circle"><i class="fab fa-instagram"></i></a>
+    </div>
+    <!-- end home  -->
+
+    <div class="container-fluid p-5 " style="background-color: #035883a8;">
+        <h1 class="fw-bold text-center d-inline-block"
+            style="background-image: linear-gradient(90deg, #6610f2,#6b0195,#0800f7 ); -webkit-background-clip: text; color: transparent;">
+            Welcome
+        </h1>
+
+        <p class="text-white">Are you planning to visit Egypt ? Looking for the ultimate summer escape? Dive into
+            turquoise waters, relax on golden sands,
+            and soak up the endless sunshine that makes every day unforgettable.</p>
+        <button type="button" class="btn text-white" style="background-color: #043b8e;">Learn more</button>
+
+    </div>
+    <hr>
+
+    <div style="background-color: #02557f;">
+        <h1 class=" d-flex justify-content-center align-items-center text-white p-5 rounded">Popular destinations in
+            Egypt</h1>
+    </div>
+
+    <div id="accordion">
+
+        <div class="card">
+            <div class="card-header">
+                <a class="btn d-flex justify-content-between align-items-center w-100 collapsed"
+                    data-bs-toggle="collapse" href="#collapseone" aria-expanded="false">
+                    <p class="collapses">
+                        GIZA CITY
+                    </p>
+                    <span>
+                        <i class="fa-solid fa-chevron-down show-when-collapsed"></i>
+                        <i class="fa-solid fa-chevron-up hide-when-collapsed"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div id="collapseone" class="collapse" data-bs-parent="#accordion">
+                <div class="card-body">
+                    Home to the legendary pyramids and the Sphinx, Giza blends ancient history with the vibrant energy
+                    of modern life.
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <a class="btn d-flex justify-content-between align-items-center w-100 collapsed"
+                    data-bs-toggle="collapse" href="#collapsetwo" aria-expanded="false">
+                    <p class="collapses">
+                        LUXOR CITY
+                    </p>
+                    <span>
+                        <i class="fa-solid fa-chevron-down show-when-collapsed"></i>
+                        <i class="fa-solid fa-chevron-up hide-when-collapsed"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div id="collapsetwo" class="collapse" data-bs-parent="#accordion">
+                <div class="card-body">
+                    Known as the world’s greatest open-air museum, Luxor is filled with grand temples, royal tombs, and
+                    timeless treasures along the Nile.
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <a class="btn d-flex justify-content-between align-items-center w-100 collapsed"
+                    data-bs-toggle="collapse" href="#collapsethree" aria-expanded="false">
+                    <p class="collapses">
+                        SINAI PENINSULA
+                    </p>
+                    <span>
+                        <i class="fa-solid fa-chevron-down show-when-collapsed"></i>
+                        <i class="fa-solid fa-chevron-up hide-when-collapsed"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div id="collapsethree" class="collapse" data-bs-parent="#accordion">
+                <div class="card-body">
+                    A land of stunning contrasts, the Sinai Peninsula offers golden deserts, rugged mountains, and
+                    crystal-clear waters perfect for adventure and relaxation.
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <hr>
+    <div style="background-color: #02557f;" class=" text-white text-center py-2 fs-4 fw-bold">
+        Translate From Arabic To English
+    </div>
+
+    <div class=" p-3" style="background-color: #02b7df;">
+        <p class="fw-bold text-white">Write and Translate <span class="fs-4 text-dark fst-normal">Press Here</span>
+        </p>
+
+        <div class="d-flex">
+            <div class="flex-grow-1 me-3 position-relative">
+                <div class="copybtnGroup">
+                    <button type="button" class="btn m-2 copybtn" data-bs-target="#myModal" data-bs-toggle="modal"
+                        style="background-color: white;color: #008dd3;">
+                        Copy
+                    </button>
+                    <div class="messege">
+                        copied!
+                    </div>
+                </div>
+                <textarea class="form-control" rows="5" placeholder="translate:"></textarea>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="myModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h4 class="modal-title">sohailamo-code.github.io.says</h4>
+                </div>
+
+
+                <div class="modal-body" dir="rtl">
+                    تم نسخ النص
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">ok</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class=" p-3" style="background-color: #02b7df;">
+        <p class="fw-bold text-white">Write and Translate <span class="fs-4 text-dark fst-normal">Press Here</span>
+        </p>
+
+        <div class="d-flex">
+            <div class="flex-grow-1 me-3 position-relative">
+                <div class="copybtnGroup">
+                    <button type="button" class="btn m-2 copybtn" data-bs-target="#myModal2" data-bs-toggle="modal"
+                        style="background-color: white;color: #008dd3;">
+                        Copy
+                    </button>
+                    <div class="messege">
+                        copied!
+                    </div>
+                </div>
+                <textarea class="form-control" rows="5" placeholder="translate:"></textarea>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="myModal2">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h4 class="modal-title">sohailamo-code.github.io.says</h4>
+                </div>
+
+
+                <div class="modal-body" dir="rtl">
+                    تم نسخ النص
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">ok</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class=" p-3" style="background-color: #02b7df;">
+        <p class="fw-bold text-white">Write and Translate <span class="fs-4 text-dark fst-normal">Press Here</span>
+        </p>
+
+        <div class="d-flex">
+            <div class="flex-grow-1 me-3 position-relative">
+                <div class="copybtnGroup">
+                    <button type="button" class="btn m-2 copybtn" data-bs-target="#myModal3" data-bs-toggle="modal"
+                        style="background-color: white;color: #008dd3;">
+                        Copy
+                    </button>
+                    <div class="messege">
+                        copied!
+                    </div>
+                </div>
+                <textarea class="form-control" rows="5" placeholder="translate:"></textarea>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="myModal3">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h4 class="modal-title">sohailamo-code.github.io.says</h4>
+                </div>
+
+
+                <div class="modal-body" dir="rtl">
+                    تم نسخ النص
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">ok</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- ------------------------------------------- -->
+    <div class="fixed-bg-section">
+        <div class="overlay-text">
+        </div>
+    </div>
+    <div style="text-align: center; background-color: #5cc9ffb8;" class="p-2">
+        <h4 class="text-center  egypt2 fs-1 fw-bold m-4">Places to visit in Egypt</h4>
+
+    </div>
+    <!-- ------------------------------------------- -->
+    <div class="container pt-5 ">
+        <div class="row">
+            <div class="col-md-4 pt-5">
+                <div class="card overlay px-2">
+                    <img class="card-img-top" src="./images/four-seasons-2083680_1280.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;">Maldives
+                            <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                        </h4>
+                        <h2 class="card-title  fs-6" style="color: #02b7df;">Clear Beaches</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 pt-5">
+                <div class="card overlay px-2">
+                    <img class="card-img-top" src="./images/sunset-8627419_1280.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;">Hurghada
+                            <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                        </h4>
+                        <h4 class="card-title fs-6" style="color: #02b7df;">Coral Reefs</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 pt-5">
+                <div class="card overlay px-2">
+                    <img class="card-img-top" src="./images/beach-9319305_1280.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;">El Gouna
+                            <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                        </h4>
+                        <h4 class="card-title fs-6" style="color: #02b7df;">Lagoon View</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 pt-5">
+                <div class="card overlay px-2">
+                    <img class="card-img-top" src="./images/beach-9319305_1280.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;">El Gouna
+                            <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                        </h4>
+                        <h4 class="card-title fs-6" style="color: #02b7df;">Lagoon View</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 pt-5">
+                <div class="card overlay px-2">
+                    <img class="card-img-top" src="./images/sea-541857_1280.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;">Alex
+                            <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                        </h4>
+                        <h4 class="card-title fs-6" style="color: #02b7df;">White Waves</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 pt-5">
+                <div class="card overlay px-2">
+                    <img class="card-img-top" src="./images/sea-5213746_1280.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;">North Coast
+                            <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                        </h4>
+                        <h4 class="card-title fs-6" style="color: #02b7df;">White Waves</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-around group">
+                <div class="col-md-4 pt-5">
+                    <div class="card overlay px-2">
+                        <img class="card-img-top" src="./images/beach-2444040_1280.jpg" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;"> Ras Sudr
+                                <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                            </h4>
+                            <h4 class="card-title fs-6" style="color: #02b7df;">Sea Breeze</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 pt-5">
+                    <div class="card overlay px-2">
+                        <img class="card-img-top" src="./images/polynesia-3021072_1280.jpg" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title d-flex justify-content-between" style="color: #02b7df;">Marsa Alam
+                                <a href="#" id="price" class="btn btn-info text-white fw-bold">Know More</a>
+                            </h4>
+                            <h4 class="card-title fs-6" style="color: #02b7df;">Sunny Shores</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <hr>
+    <div class="fixed-bg-section2">
+        <div class="overlay-text">
+        </div>
+    </div>
+    <hr>
+    <div class=" " style="background-color: #8fdaff7e;">
+        <h1 class=" p-3  d-flex justify-content-center  fs-1 egypt3 align-items-center">THANKS FOR</h1>
+    </div>
+    <hr class="p-0 m-0">
+
+    <div class="container pt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-4 pt-5 scale">
+                <div class="card position-relative cover border-0 gap-3 rounded overflow-hidden mx-auto"
+                    style="width: 100%; max-width: 350px;">
+                    <img class="card-img-top" src="./images/photo_2025-08-02_23-02-55.jpg" alt="Card image"
+                        style="height: 300px; object-fit: cover; ">
+
+                    <div
+                        class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-between p-3">
+                        <div class="text">
+                            <p class="card-text text-white  p-0 mb-0" style="z-index: 1;position: relative;">All thanks
+                                and
+                                Appreciaton</p>
+                            <p class="card-text fs-8 text-white" style="z-index: 1;position: relative;">October 15,2025
+                            </p>
+                        </div>
+
+                        <div class="d-flex flex-column align-items-start">
+                            <img src="./images/photo_2025-08-02_23-02-55.jpg" class="rounded-circle smallimg mb-2"
+                                style="width: 80px; height: 90px; object-fit: cover;" alt="Profile">
+                            <h4 class="card-title fs-6 text-white  p-0 mb-0" style="z-index: 1;">Eng.Mohamed Ghaly</h4>
+                            <p class="card-text fs-6 text-white" style="z-index: 1;">Director of UIUX.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 pt-5 scale">
+                <div class="card position-relative cover border-0 rounded overflow-hidden mx-auto"
+                    style="width: 100%; max-width: 350px;">
+                    <img class="card-img-top" src="./images/photo_2025-08-02_23-03-09.jpg" alt="Card image"
+                        style="height: 300px; object-fit: cover;">
+
+                    <div
+                        class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-between p-3">
+                        <div class="text">
+                            <p class="card-text text-white  p-0 mb-0" style="z-index: 1;position: relative;">All thanks
+                                and Appreciaton</p>
+                            <p class="card-text fs-8 text-white" style="z-index: 1;position: relative;">October 15,2025
+                            </p>
+                        </div>
+
+                        <div class="d-flex flex-column align-items-start">
+                            <img src="./images/photo_2025-08-02_23-03-09.jpg" class="rounded-circle smallimg mb-2"
+                                style="width: 80px; height: 90px; object-fit: cover;" alt="Profile">
+                            <h4 class="card-title fs-6  p-0 mb-0 text-white" style="z-index: 1;">Eng.Islam Ahmed</h4>
+                            <p class="card-text fs-6 text-white" style="z-index: 1;">Director of UIUX.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 pt-5 scale">
+                <div class="card position-relative cover border-0 rounded overflow-hidden mx-auto"
+                    style="width: 100%; max-width: 350px;">
+                    <img class="card-img-top" src="./images/photo_2025-08-02_23-03-14.jpg" alt="Card image"
+                        style="height: 300px; object-fit: cover;">
+
+                    <div
+                        class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-flex flex-column justify-content-between p-3">
+                        <div class="text">
+                            <p class="card-text text-white  p-0 mb-0" style="z-index: 1;position: relative;">All thanks
+                                and Appreciaton</p>
+                            <p class="card-text fs-8 text-white" style="z-index: 1;position: relative;">October 15,2025
+                            </p>
+                        </div>
+
+                        <div class="d-flex flex-column align-items-start">
+                            <img src="./images/photo_2025-08-02_23-03-14.jpg" class="rounded-circle smallimg mb-2"
+                                style="width: 80px; height: 90px; object-fit: cover;" alt="Profile">
+                            <h4 class="card-title fs-6 p-0 mb-0 text-white" style="z-index: 1;">Eng.Ahmd Ali</h4>
+                            <p class="card-text fs-8   text-white" style="z-index: 1;">Director of UIUX.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    
+
+    <!-- ---------------------------------------------------- -->
+
+    <div class="container my-5">
+        <div style="text-align: center;">
+        <hr>
+
+            <h4 class="text-center egypt fs-4 fw-bold my-4 mb-0">EGYPT NEWS</h4>
+
+        </div>
+        <div class="card shadow border-0">
+            <div class="row g-0">
+
+                <div class="col-md-8 p-4">
+                    <h5 class="card-title" style="color: #007599;">Podcast Title</h5>
+                    <p class="text-muted mb-2"><i class="bi bi-calendar3 me-2"></i>Mon, May 25th 2020</p>
+                    <div id="target" class="progress " style="height: 8px; width: 23%;">
+                        <div class="progress-bar bg-primary"></div>
+                    </div>
+                    <p class="card-text p-4">
+                        The Maldives is a tropical paradise where endless stretches of white sandy beaches meet the
+                        gentle rhythm of turquoise waves. Scattered across the Indian Ocean, its idyllic islands are
+                        home to luxurious overwater villas, each offering uninterrupted views of the horizon. Beneath
+                        Whether you seek peaceful relaxation under swaying palms or thrilling water
+                        adventures, the Maldives offers an escape that feels like a dream brought to life.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-secondary btn-sm"><i
+                                class="fa-solid fa-podcast me-1"></i>Podcast</button>
+                        <button class="btn btn-secondary btn-sm"><i class="fa-solid fa-clock me-1"></i></i>55
+                            mins</button>
+                        <button class="btn btn-secondary playBtn btn-sm"><i class="fa-solid fa-play me-1"></i></i>Play
+                            Episode</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <img src="./images/beach-1761410_1280.jpg" class="img-fluid h-100 rounded-end" style="clip-path: polygon(38% 0, 100% 0, 100% 100%, 46% 100%);
+              width: 100%; height: 300px; object-fit: cover;" alt="News Image">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container my-5">
+        <div class="card shadow border-0">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <img src="./images/beach-1850059_1280.jpg" class="img-fluid h-100 rounded-end" style="clip-path: polygon(0% 0%, 66% 0%, 57% 102%, 0% 100%);
+              width: 100%; height: 300px; object-fit: cover;" alt="News Image">
+                </div>
+                <div class="col-md-8 p-4">
+                    <h5 class="card-title" style="color: #007599;">Podcast Title</h5>
+                    <p class="text-muted mb-2"><i class="bi bi-calendar3 me-2"></i>Mon, May 25th 2020</p>
+                    <div id="target" class="progress " style="height: 8px; width: 23%;">
+                        <div class="progress-bar bg-danger"></div>
+                    </div>
+                    <p class="card-text p-4">
+                        Sharm El Sheikh is a vibrant coastal gem where the golden desert meets the Red Sea’s
+                        crystal-clear waters. World-renowned for its colorful coral reefs and diverse marine life, it’s
+                        a paradise for diving and snorkeling enthusiasts. By day, you can explore sandy beaches and
+                        enjoy thrilling water sports, and by night, the city comes alive with lively markets, fine
+                        dining, and a warm, welcoming atmosphere.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-secondary btn-sm"><i
+                                class="fa-solid fa-podcast me-1"></i>Podcast</button>
+                        <button class="btn btn-secondary btn-sm"><i class="fa-solid fa-clock me-1"></i></i>55
+                            mins</button>
+                        <button class="btn btn-secondary playBtn1 btn-sm"><i class="fa-solid fa-play me-1"></i></i>Play
+                            Episode</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="card shadow border-0">
+            <div class="row g-0">
+
+                <div class="col-md-8 p-4">
+                    <h5 class="card-title" style="color: #007599;">Podcast Title</h5>
+                    <p class="text-muted mb-2"><i class="bi bi-calendar3 me-2"></i>Mon, May 25th 2020</p>
+                    <div id="target" class="progress " style="height: 8px; width: 23%;">
+                        <div class="progress-bar bg-warning"></div>
+                    </div>
+                    <p class="card-text p-4">
+                        Alexandria, the “Pearl of the Mediterranean,” blends ancient history with modern charm. Stroll
+                        along the scenic Corniche, explore historic sites like the Citadel of Qaitbay, and enjoy fresh
+                        seafood with sea views. Its cultural richness and relaxed coastal vibe make Alexandria a
+                        captivating destination all year round.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-secondary btn-sm"><i
+                                class="fa-solid fa-podcast me-1"></i>Podcast</button>
+                        <button class="btn btn-secondary btn-sm"><i class="fa-solid fa-clock me-1"></i></i>55
+                            mins</button>
+                        <button class="btn btn-secondary playBtn2 btn-sm"><i class="fa-solid fa-play me-1"></i></i>Play
+                            Episode</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <img src="./images/beach-4378548_1280.jpg" class="img-fluid h-100 rounded-end" style="clip-path: polygon(38% 0, 100% 0, 100% 100%, 46% 100%);
+              width: 100%; height: 300px; object-fit: cover;" alt="News Image">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container my-5">
+        <div class="card shadow border-0">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <img src="./images/coast-4478424_1280.jpg" class="img-fluid h-100 rounded-end" style="clip-path: polygon(0% 0%, 66% 0%, 57% 102%, 0% 100%);
+              width: 100%; height: 300px; object-fit: cover;" alt="News Image">
+                </div>
+                <div class="col-md-8 p-4">
+                    <h5 class="card-title" style="color: #007599;">Podcast Title</h5>
+                    <p class="text-muted mb-2"><i class="bi bi-calendar3 me-2"></i>Mon, May 25th 2020</p>
+                    <div id="target" class="progress " style="height: 8px; width: 23%;">
+                        <div class="progress-bar bg-info"></div>
+                    </div>
+                    <p class="card-text p-4">
+                        The North Coast is Egypt’s summer playground, with endless stretches of soft white sand and calm
+                        blue waters. Luxury resorts, lively beach clubs, and a laid-back atmosphere make it the perfect
+                        place to unwind and enjoy sunny days by the sea.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-secondary btn-sm"><i
+                                class="fa-solid fa-podcast me-1"></i>Podcast</button>
+                        <button class="btn btn-secondary btn-sm"><i class="fa-solid fa-clock me-1"></i></i>55
+                            mins</button>
+                        <button class="btn btn-secondary playBtn3 btn-sm"><i class="fa-solid fa-play me-1"></i></i>Play
+                            Episode</button>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <div class="p-4">
+        <div style="text-align: center;">
+            <h4 class="text-center egypt text-primary fs-2 fw-bold my-0">JOIN US</h4>
+
+        </div>
+        <div class="container  py-0">
+            <div class="row text-center g-4">
+
+                <div class="col-sm-3">
+                    <div class="card icon d-flex align-items-center justify-content-center shadow p-0">
+                        <p class="fw-bold">Subscribe Now</p>
+                        <img src="./images/photo_2025-08-01_02-18-38-removebg-preview.png" class=" mx-auto d-block"
+                            alt="icon" width="100px" height="100px">
+                        <p class="text-primary mt-2">Go to link</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-3">
+                    <div class="card icon d-flex align-items-center justify-content-center shadow p-0">
+                        <p class="fw-bold ">Follow</p>
+                        <img src="./images/photo_2025-08-01_02-19-08-removebg-preview.png" class=" mx-auto d-block"
+                            alt="icon" width="100px" height="100px">
+                        <p class="text-primary mt-2">Go to link</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-3">
+                    <div class="card icon d-flex align-items-center justify-content-center shadow p-0">
+                        <p class="fw-bold">Like the page</p>
+                        <img src="./images/photo_2025-08-01_02-19-13-removebg-preview.png" class=" mx-auto d-block"
+                            width="100px" height="100px" alt="icon">
+                        <p class="text-primary mt-2">Go to link</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-3">
+                    <div class="card icon d-flex align-items-center justify-content-center shadow p-0">
+                        <p class="fw-bold">Watch videos</p>
+                        <img src="./images/photo_2025-08-01_02-19-18-removebg-preview.png" class=" mx-auto d-block"
+                            alt="icon" width="100px" height="100px">
+                        <p class="text-primary mt-2">Go to link</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+
+
+    <div class="container-fluid footer">
+        <hr>
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-4 mb-4">
+                <hr style="color: white;">
+                <div class="d-flex justify-content-center align-items-center">
+                    <img src="./images/ameland-5651866_1280.jpg" class="rounded-circle image me-3" alt="icon"
+                        width="100">
+
+                    <h4 class="text-white">Good Company</h4>
+                </div>
+                <hr style="color: white;">
+                <p class="text-white">Tel: 000-000-000</p>
+                <p class="text-white">Address: EGYPT</p>
+                <p class="text-white">Fax: 000-000-000</p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <hr style="color: white;">
+
+                <div class="d-flex justify-content-center align-items-center">
+                    <img src="./images/ameland-5651866_1280.jpg" class="rounded-circle image me-3" alt="icon"
+                        width="100">
+                    <h5 class="text-white">Important Links</h5>
+                </div>
+                <hr style="color: white;">
+                <p class="hover">Visit Us</p>
+                <p class="hover">Take alook</p>
+                <p class="hover">Your health is more important</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <hr style="color: white;">
+
+                <div class="d-flex justify-content-center align-items-center">
+                    <img src="./images/ameland-5651866_1280.jpg" class="rounded-circle image me-3" image alt="icon"
+                        width="100">
+                    <h5 class="text-white">Vision</h5>
+                </div>
+                <hr style="color: white;">
+                <p class="text-white">Services for all</p>
+                <p class="text-white">Provide best services</p>
+                <p class="text-white">You will be better than before</p>
+            </div>
+        </div>
+        <hr style="color: white;">
+        <div style="text-align: center;">
+            <h4 class="text-center egypt2 fw-bold mb-2">COPYRIGHT &copy; 2025 ALL RIGHTS RESERVED</h4>
+        </div>
+        <hr class="p-0 m-0" style="color: white;">
+        <h4 class="p-3" style="color: #008dd3;"></h4>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,378 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Kotta+One&family=Lemonada:wght@300..700&family=Mooli&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&family=Signika:wght@300..700&family=Tagesschrift&display=swap');
+
+
+body {
+  background-color: rgba(0, 0, 0, 0.183) !important;
+  padding-top: 70px;
+}
+
+.modal-backdrop {
+  display: none;
+}
+
+.dropdown-menu .dropdown-item {
+  color: #008dd3;
+  font-weight: 500;
+}
+
+.drop {
+  background-color: white !important;
+  border: 2px solid #1ccef2 !important;
+  color: #1ccef2 !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: rgba(81, 165, 248, 0.194);
+  color: #001f4d;
+}
+
+input {
+  border: 2px solid #1ccef2 !important;
+}
+
+.searc {
+  background-color: #1ccef2 !important;
+  color: white !important;
+}
+
+.searc:hover {
+  background-color: #1bb2d0 !important;
+}
+
+.navbar-brand {
+  background: -webkit-linear-gradient(-90deg, #b300ff, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+
+}
+
+.facebook {
+  background-color: rgba(255, 255, 8, 0.308) !important;
+}
+
+.facebook:hover {
+  background-color: rgb(227, 227, 0) !important;
+}
+
+.whatsapp {
+  background-color: rgba(8, 255, 66, 0.261) !important;
+}
+
+.whatsapp:hover {
+  background-color: rgb(0, 227, 23) !important;
+}
+
+.twitter {
+  background-color: rgba(8, 185, 255, 0.275) !important;
+}
+
+.twitter:hover {
+  background-color: rgb(0, 178, 227) !important;
+}
+
+.linked {
+  background-color: rgba(8, 24, 255, 0.279) !important;
+}
+
+.linked:hover {
+  background-color: rgb(0, 4, 227) !important;
+}
+
+.inst {
+  background-color: rgba(234, 8, 255, 0.259) !important;
+}
+
+.inst:hover {
+  background-color: rgb(234, 8, 255) !important;
+}
+
+a.collapsed .show-when-collapsed {
+  display: inline;
+}
+
+a.collapsed .hide-when-collapsed {
+  display: none;
+}
+
+a:not(.collapsed) .show-when-collapsed {
+  display: none;
+}
+
+a:not(.collapsed) .hide-when-collapsed {
+  display: inline;
+}
+
+.progress-bar {
+  width: 10%;
+}
+
+.row:hover .progress-bar {
+  width: 100%;
+}
+
+.collapses {
+  background-image: linear-gradient(180deg, #0dcaf0, #a068f9, #4d00e7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: start;
+}
+
+/* .btn:hover{
+background-color: rgb(219, 218, 218) !important;
+border:2px solid white !important;
+} */
+.copybtnGroup {
+  position: relative;
+  display: inline-block;
+}
+
+.messege {
+  position: absolute;
+  top: 105%;
+  left: 90%;
+  transform: translateY(-50%);
+  background-color: #d1ecf1;
+  color: #004085;
+  font-weight: bold;
+  border-radius: 0px 10px 10px;
+  padding: 3px 10px;
+  font-size: 14px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.copybtnGroup:focus-within .messege {
+  opacity: 1;
+}
+
+.overlay {
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overlay::before,
+.overlay::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  background: rgba(116, 183, 194, 0.304);
+  z-index: 1;
+  transform: scale(0);
+  pointer-events: none;
+  transition: transform .8s ease;
+}
+
+.overlay::before {
+  transform-origin: top left;
+}
+
+.overlay::after {
+  transform-origin: bottom right;
+}
+
+.overlay:hover::before,
+.overlay:hover::after {
+  transform: scale(1);
+}
+
+.overlay .card-body {
+  position: relative;
+}
+
+.scale {
+  transition: transform 0.8s ease;
+}
+
+.cover {
+  position: relative;
+  overflow: hidden;
+}
+
+.cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(133, 132, 132, 0.37);
+  pointer-events: none;
+  z-index: 1;
+  transition: 0.3s ease;
+}
+
+.cover:hover::before {
+  background: rgba(0, 120, 240, 0.194);
+}
+
+.smallimg {
+  position: relative;
+  z-index: 2;
+}
+
+.scale:hover {
+  transform: scale(0.9);
+}
+
+.text {
+  transition: 0.3s ease;
+}
+
+.scale:hover .text {
+  margin-top: 20px !important;
+}
+
+.egypt {
+  background-image: linear-gradient(180deg, #db10f2, #0dcaf0) !important;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.play {
+  transition: 0.4s ease !important;
+}
+
+.play:hover {
+  background-color: #565656 !important;
+  color: #d1ecf1 !important;
+}
+
+.icon {
+  min-height: 260px;
+  background-color: transparent;
+}
+
+.icon img {
+  display: block;
+  object-fit: contain;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  border-radius: 28px;
+  background: transparent;
+}
+
+.fw-bold {
+  color: #00c6ff;
+}
+
+.footer {
+  background-color: #0dcaf0;
+}
+
+.hover {
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.hover:hover {
+  color: rgb(119, 113, 113);
+
+}
+
+.egypt2 {
+  background-image: linear-gradient(180deg, #370df0, #6610f2) !important;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.egypt3 {
+  background-image: linear-gradient(180deg, #6610f2, #0dd5f0) !important;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.image {
+  box-shadow: 0px 0px 13px 6px #ffffff;
+  width: 80px !important;
+  height: 80px !important;
+}
+
+.fixed-bg-section {
+  position: relative;
+  height: 50vh;
+  background: url('../images/beach-1824855_1280.jpg') center / cover no-repeat fixed;
+
+}
+
+.fixed-bg-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.fixed-bg-section2 {
+  position: relative;
+  height: 50vh;
+  background: url('../images/sunrise-8235458_1280.jpg') center / cover no-repeat fixed;
+
+}
+
+.playBtn:hover {
+  background-color: rgb(185, 120, 0) !important;
+  border: 1px solid rgb(185, 120, 0) !important;
+}
+
+.playBtn1:hover {
+  background-color: rgb(0, 185, 154) !important;
+  border: 1px solid rgb(0, 185, 154) !important;
+}
+
+.playBtn2:hover {
+  background-color: rgb(123, 0, 185) !important;
+  border: 1px solid rgb(123, 0, 185) !important;
+}
+
+.playBtn3:hover {
+  background-color: rgb(0, 71, 185) !important;
+  border: 1px solid rgb(0, 71, 185) !important;
+}
+
+@media (max-width: 768px) {
+  .group {
+    flex-direction: column;
+  }
+
+  .img-fluid {
+    clip-path: none !important;
+  }
+
+  .carousel-caption h5{
+    font-size: 1rem !important;
+  }
+  .carousel-caption p{
+    font-size: 0.7rem !important;
+  }
+}
